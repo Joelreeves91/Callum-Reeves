@@ -1,4 +1,4 @@
-const CACHE = 'plan-callum-5k-10k-2027-r8k4q-e1e76625a8';
+const CACHE = 'plan-callum-5k-10k-2027-r8k4q-55bb1a19da';
 const PRECACHE = ['/', '/manifest.json', '/icon-192.png', '/icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(PRECACHE).catch(()=>{})).then(()=>self.skipWaiting()));
